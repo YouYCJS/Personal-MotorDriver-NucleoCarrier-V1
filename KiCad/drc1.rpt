@@ -1,0 +1,410 @@
+** Drc report for Nucleo_Carrier_V1.kicad_pcb **
+** Created on 2026-12-09T11:49:20 **
+** Report includes: Errors, Warnings **
+
+** Found 98 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: 부품자리 제약조건 기판 설정; error
+    @(110.1260 mm, 99.5310 mm): Footprint H9
+    @(115.2060 mm, 102.0960 mm): Footprint J12
+[copper_edge_clearance]: 기판 모서리 공간거리 위반 (기판 구성 제약 모서리 공간거리 0.5000 mm; 실제값 0.2771 mm)
+    Rule: 기판 구성 제약 모서리; error
+    @(113.6760 mm, 189.8960 mm): Segment on Edge.Cuts
+    @(113.1489 mm, 180.8501 mm): Track [GND] on B.Cu, length 11.4205 mm
+[copper_edge_clearance]: 기판 모서리 공간거리 위반 (기판 구성 제약 모서리 공간거리 0.5000 mm; 실제값 0.2462 mm)
+    Rule: 기판 구성 제약 모서리; error
+    @(113.6760 mm, 192.0960 mm): Segment on Edge.Cuts
+    @(113.1489 mm, 192.2706 mm): Track [GND] on B.Cu, length 0.4207 mm
+[copper_edge_clearance]: 기판 모서리 공간거리 위반 (기판 구성 제약 모서리 공간거리 0.5000 mm; 실제값 0.2221 mm)
+    Rule: 기판 구성 제약 모서리; error
+    @(113.6760 mm, 192.0960 mm): Segment on Edge.Cuts
+    @(113.4464 mm, 192.5681 mm): Track [GND] on B.Cu, length 25.7655 mm
+[starved_thermal]: 불완전한 영역에 대한 열 방출 연결 (레이어 B.Cu, 고립된 섬에 연결된 2 스포크)
+    Local override; error
+    @(50.3000 mm, 50.3000 mm): Zone 'GND_B' [GND] on B.Cu, priority 0
+    @(115.2060 mm, 150.3560 mm): PTH pad 39 [GND] of J12
+[starved_thermal]: 불완전한 영역에 대한 열 방출 연결 (레이어 F.Cu, 고립된 섬에 연결된 2 스포크)
+    Local override; error
+    @(50.3000 mm, 50.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+    @(117.7460 mm, 124.9560 mm): PTH pad 20 [GND] of J12
+[starved_thermal]: 불완전한 영역에 대한 열 방출 연결 (레이어 F.Cu, 고립된 섬에 연결된 4 스포크)
+    Local override; error
+    @(50.3000 mm, 50.3000 mm): Zone 'GND_F' [GND] on F.Cu, priority 0
+    @(117.7460 mm, 168.1360 mm): PTH pad 54 [GND] of J12
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(151.5000 mm, 154.0000 mm): PCB text 'SENSE J15' on F.Silkscreen
+    @(150.0000 mm, 155.4300 mm): Reference field of R27
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(150.2373 mm, 155.4775 mm): Segment of R26 on F.Silkscreen
+    @(150.0000 mm, 155.4300 mm): Reference field of R27
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(152.1000 mm, 154.0000 mm): Reference field of J5
+    @(151.5000 mm, 154.0000 mm): PCB text 'SENSE J15' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(150.0000 mm, 157.4300 mm): Reference field of R26
+    @(151.5000 mm, 154.0000 mm): PCB text 'SENSE J15' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(150.2373 mm, 157.4775 mm): Segment of R25 on F.Silkscreen
+    @(150.0000 mm, 157.4300 mm): Reference field of R26
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(116.5000 mm, 99.5000 mm): PCB text 'CN12' on F.Silkscreen
+    @(116.4760 mm, 99.3260 mm): Reference field of J12
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(142.0000 mm, 91.0700 mm): Reference field of R11
+    @(142.0000 mm, 91.4300 mm): Reference field of R22
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(156.2000 mm, 101.3000 mm): PCB text 'STATOR (V3.5 J3)' on F.Silkscreen
+    @(152.7000 mm, 102.7500 mm): Rectangle of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(156.2000 mm, 101.3000 mm): PCB text 'STATOR (V3.5 J3)' on F.Silkscreen
+    @(152.7000 mm, 100.2500 mm): Rectangle of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(156.2000 mm, 101.3000 mm): PCB text 'STATOR (V3.5 J3)' on F.Silkscreen
+    @(152.7000 mm, 107.7500 mm): Rectangle of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(156.2000 mm, 101.3000 mm): PCB text 'STATOR (V3.5 J3)' on F.Silkscreen
+    @(152.7000 mm, 105.2500 mm): Rectangle of J3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(141.7627 mm, 91.9775 mm): Segment of R11 on F.Silkscreen
+    @(142.0000 mm, 91.4300 mm): Reference field of R22
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(142.0000 mm, 96.0700 mm): Reference field of R9
+    @(141.7627 mm, 95.5225 mm): Segment of R12 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(142.0000 mm, 93.5700 mm): Reference field of R12
+    @(141.7627 mm, 93.0225 mm): Segment of R11 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(142.0000 mm, 101.0700 mm): Reference field of R7
+    @(141.7627 mm, 100.5225 mm): Segment of R10 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(141.7627 mm, 103.0225 mm): Segment of R7 on F.Silkscreen
+    @(142.0000 mm, 103.5700 mm): Reference field of R8
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(142.0000 mm, 98.5700 mm): Reference field of R10
+    @(141.7627 mm, 98.0225 mm): Segment of R9 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(142.0000 mm, 91.0700 mm): Reference field of R11
+    @(142.2373 mm, 90.5225 mm): Segment of R22 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(112.1500 mm, 61.0000 mm): Reference field of C4
+    @(111.9100 mm, 61.7113 mm): Segment of C5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(158.8100 mm, 87.4400 mm): Segment of J3 on F.Silkscreen
+    @(154.0000 mm, 87.0000 mm): PCB text '12V IN' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(151.0000 mm, 71.3000 mm): PCB text 'TO V3.5 J2' on F.Silkscreen
+    @(154.0000 mm, 71.5500 mm): Reference field of J1
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(152.7000 mm, 95.2500 mm): Rectangle of J3 on F.Silkscreen
+    @(156.2000 mm, 101.3000 mm): PCB text 'STATOR (V3.5 J3)' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(152.7000 mm, 135.2500 mm): Rectangle of J4 on F.Silkscreen
+    @(156.2000 mm, 131.3000 mm): PCB text 'ROTOR (V3.5 J103)' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(156.2000 mm, 131.3000 mm): PCB text 'ROTOR (V3.5 J103)' on F.Silkscreen
+    @(152.7000 mm, 132.7500 mm): Rectangle of J4 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(150.0000 mm, 150.5700 mm): Reference field of R28
+    @(151.5000 mm, 154.0000 mm): PCB text 'SENSE J15' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(152.7000 mm, 137.7500 mm): Rectangle of J4 on F.Silkscreen
+    @(156.2000 mm, 131.3000 mm): PCB text 'ROTOR (V3.5 J103)' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(141.7627 mm, 138.0225 mm): Segment of R13 on F.Silkscreen
+    @(142.0000 mm, 138.5700 mm): Reference field of R14
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(142.0000 mm, 136.0700 mm): Reference field of R13
+    @(141.7627 mm, 135.5225 mm): Segment of R16 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(152.7000 mm, 130.2500 mm): Rectangle of J4 on F.Silkscreen
+    @(156.2000 mm, 131.3000 mm): PCB text 'ROTOR (V3.5 J103)' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(152.7000 mm, 127.7500 mm): Rectangle of J4 on F.Silkscreen
+    @(156.2000 mm, 131.3000 mm): PCB text 'ROTOR (V3.5 J103)' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(152.7000 mm, 125.2500 mm): Rectangle of J4 on F.Silkscreen
+    @(156.2000 mm, 131.3000 mm): PCB text 'ROTOR (V3.5 J103)' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(142.0000 mm, 128.5700 mm): Reference field of R18
+    @(141.7627 mm, 128.0225 mm): Segment of R17 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(141.7627 mm, 125.5225 mm): Segment of R20 on F.Silkscreen
+    @(142.0000 mm, 126.0700 mm): Reference field of R17
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(142.0000 mm, 133.5700 mm): Reference field of R16
+    @(141.7627 mm, 133.0225 mm): Segment of R15 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(142.0000 mm, 131.0700 mm): Reference field of R15
+    @(141.7627 mm, 130.5225 mm): Segment of R18 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(142.0000 mm, 108.5700 mm): Reference field of R6
+    @(141.7627 mm, 108.0225 mm): Segment of R5 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(142.0000 mm, 121.0700 mm): Reference field of R19
+    @(142.2373 mm, 120.5225 mm): Segment of R24 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(142.0000 mm, 121.4300 mm): Reference field of R24
+    @(142.0000 mm, 121.0700 mm): Reference field of R19
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(142.0000 mm, 121.4300 mm): Reference field of R24
+    @(141.7627 mm, 121.9775 mm): Segment of R19 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(142.0000 mm, 123.5700 mm): Reference field of R20
+    @(141.7627 mm, 123.0225 mm): Segment of R19 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(141.7627 mm, 105.5225 mm): Segment of R8 on F.Silkscreen
+    @(142.0000 mm, 106.0700 mm): Reference field of R5
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(55.5000 mm, 99.5000 mm): PCB text 'CN11' on F.Silkscreen
+    @(55.5160 mm, 99.3010 mm): Reference field of J11
+[silk_overlap]: Silkscreen clearance
+    Rule: 기판 구성 제약 실크; warning
+    @(71.0000 mm, 66.0700 mm): Reference field of R4
+    @(70.7627 mm, 65.5225 mm): Segment of R3 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(151.5000 mm, 154.0000 mm): PCB text 'SENSE J15' on F.Silkscreen
+    @(150.8250 mm, 156.0000 mm): Pad 1 [/XTEMP1] of R26 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(151.5000 mm, 154.0000 mm): PCB text 'SENSE J15' on F.Silkscreen
+    @(150.8250 mm, 154.0000 mm): Pad 1 [/XTEMP2] of R27 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(151.5000 mm, 154.0000 mm): PCB text 'SENSE J15' on F.Silkscreen
+    @(150.8250 mm, 158.0000 mm): Pad 1 [/XVBUS] of R25 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.0000 mm, 157.4300 mm): Reference field of R26
+    @(150.8250 mm, 158.0000 mm): Pad 1 [/XVBUS] of R25 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.0000 mm, 157.4300 mm): Reference field of R26
+    @(149.1750 mm, 158.0000 mm): Pad 2 [/V48_SENSE] of R25 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(145.0700 mm, 158.0000 mm): Reference field of C18
+    @(144.5000 mm, 156.7750 mm): Pad 1 [/NTC1_SENSE] of C19 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(145.0700 mm, 154.0000 mm): Reference field of C20
+    @(144.5000 mm, 155.2250 mm): Pad 2 [GND] of C19 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 98.5700 mm): Reference field of R10
+    @(141.1750 mm, 97.5000 mm): Pad 1 [/PWM_SB_LH] of R9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 93.5700 mm): Reference field of R12
+    @(141.1750 mm, 92.5000 mm): Pad 1 [/PWM_SB_RH] of R11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 96.0700 mm): Reference field of R9
+    @(141.1750 mm, 95.0000 mm): Pad 1 [/PWM_SB_RL] of R12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 101.0700 mm): Reference field of R7
+    @(141.1750 mm, 100.0000 mm): Pad 1 [/PWM_SB_LL] of R10 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 91.0700 mm): Reference field of R11
+    @(141.1750 mm, 90.0000 mm): Pad 2 [/I_SB] of R22 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(104.3200 mm, 61.0000 mm): Reference field of C6
+    @(103.1375 mm, 60.0500 mm): Pad 5 [Net-(U2-FB)] of U2 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(130.1500 mm, 61.0000 mm): Reference field of C2
+    @(129.1375 mm, 61.9500 mm): Pad 4 [GND] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(130.1500 mm, 61.0000 mm): Reference field of C2
+    @(129.1375 mm, 61.0000 mm): Pad 5 [Net-(U1-SW)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(130.1500 mm, 61.0000 mm): Reference field of C2
+    @(129.1375 mm, 60.0500 mm): Pad 6 [Net-(U1-BST)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 101.0700 mm): Reference field of R7
+    @(142.8250 mm, 100.0000 mm): Pad 2 [/XS_BL_LS] of R10 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 98.5700 mm): Reference field of R10
+    @(142.8250 mm, 97.5000 mm): Pad 2 [/XS_BL_HS] of R9 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 96.0700 mm): Reference field of R9
+    @(142.8250 mm, 95.0000 mm): Pad 2 [/XS_BR_LS] of R12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 91.0700 mm): Reference field of R11
+    @(142.8250 mm, 90.0000 mm): Pad 1 [/XS_ACS_B] of R22 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 93.5700 mm): Reference field of R12
+    @(142.8250 mm, 92.5000 mm): Pad 2 [/XS_BR_HS] of R11 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 138.5700 mm): Reference field of R14
+    @(141.1750 mm, 137.5000 mm): Pad 1 [/PWM_RA_LH] of R13 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 138.5700 mm): Reference field of R14
+    @(142.8250 mm, 137.5000 mm): Pad 2 [/XR_AL_HS] of R13 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 136.0700 mm): Reference field of R13
+    @(141.1750 mm, 135.0000 mm): Pad 1 [/PWM_RA_RL] of R16 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 136.0700 mm): Reference field of R13
+    @(142.8250 mm, 135.0000 mm): Pad 2 [/XR_AR_LS] of R16 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 128.5700 mm): Reference field of R18
+    @(141.1750 mm, 127.5000 mm): Pad 1 [/PWM_RB_LH] of R17 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 126.0700 mm): Reference field of R17
+    @(141.1750 mm, 125.0000 mm): Pad 1 [/PWM_RB_RL] of R20 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 126.0700 mm): Reference field of R17
+    @(142.8250 mm, 125.0000 mm): Pad 2 [/XR_BR_LS] of R20 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 133.5700 mm): Reference field of R16
+    @(141.1750 mm, 132.5000 mm): Pad 1 [/PWM_RA_RH] of R15 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 131.0700 mm): Reference field of R15
+    @(142.8250 mm, 130.0000 mm): Pad 2 [/XR_BL_LS] of R18 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 133.5700 mm): Reference field of R16
+    @(142.8250 mm, 132.5000 mm): Pad 2 [/XR_AR_HS] of R15 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 131.0700 mm): Reference field of R15
+    @(141.1750 mm, 130.0000 mm): Pad 1 [/PWM_RB_LL] of R18 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 108.5700 mm): Reference field of R6
+    @(141.1750 mm, 107.5000 mm): Pad 1 [/PWM_SA_LH] of R5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 121.0700 mm): Reference field of R19
+    @(141.1750 mm, 120.0000 mm): Pad 2 [/I_RB] of R24 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 121.0700 mm): Reference field of R19
+    @(142.8250 mm, 120.0000 mm): Pad 1 [/XR_ACS_B] of R24 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(151.5000 mm, 154.0000 mm): PCB text 'SENSE J15' on F.Silkscreen
+    @(150.8250 mm, 152.0000 mm): Pad 2 [GND] of R28 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.0000 mm, 155.4300 mm): Reference field of R27
+    @(150.8250 mm, 156.0000 mm): Pad 1 [/XTEMP1] of R26 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(150.0000 mm, 155.4300 mm): Reference field of R27
+    @(149.1750 mm, 156.0000 mm): Pad 2 [/NTC1_SENSE] of R26 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 128.5700 mm): Reference field of R18
+    @(142.8250 mm, 127.5000 mm): Pad 2 [/XR_BL_HS] of R17 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 123.5700 mm): Reference field of R20
+    @(142.8250 mm, 122.5000 mm): Pad 2 [/XR_BR_HS] of R19 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 123.5700 mm): Reference field of R20
+    @(141.1750 mm, 122.5000 mm): Pad 1 [/PWM_RB_RH] of R19 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 108.5700 mm): Reference field of R6
+    @(142.8250 mm, 107.5000 mm): Pad 2 [/XS_AL_HS] of R5 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 106.0700 mm): Reference field of R5
+    @(141.1750 mm, 105.0000 mm): Pad 1 [/PWM_SA_RL] of R8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 106.0700 mm): Reference field of R5
+    @(142.8250 mm, 105.0000 mm): Pad 2 [/XS_AR_LS] of R8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 103.5700 mm): Reference field of R8
+    @(141.1750 mm, 102.5000 mm): Pad 1 [/PWM_SA_RH] of R7 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(142.0000 mm, 103.5700 mm): Reference field of R8
+    @(142.8250 mm, 102.5000 mm): Pad 2 [/XS_AR_HS] of R7 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(71.0000 mm, 66.0700 mm): Reference field of R4
+    @(71.8250 mm, 65.0000 mm): Pad 2 [Net-(U4-PR1)] of R3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(71.0000 mm, 66.0700 mm): Reference field of R4
+    @(70.1750 mm, 65.0000 mm): Pad 1 [/USB_5V_LIM] of R3 on F.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

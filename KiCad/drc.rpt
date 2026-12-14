@@ -1,0 +1,46 @@
+** Drc report for Nucleo_Carrier_V1.kicad_pcb **
+** Created on 2026-12-10T18:32:25 **
+** Report includes: Errors, Warnings **
+
+** Found 7 DRC violations **
+[courtyards_overlap]: Courtyards overlap
+    Rule: 부품자리 제약조건 기판 설정; error
+    @(156.5000 mm, 55.0000 mm): Footprint H2
+    @(153.5000 mm, 65.8000 mm): Footprint J1
+[courtyards_overlap]: Courtyards overlap
+    Rule: 부품자리 제약조건 기판 설정; error
+    @(153.5000 mm, 65.8000 mm): Footprint J1
+    @(149.5000 mm, 99.0000 mm): Footprint J3
+[courtyards_overlap]: Courtyards overlap
+    Rule: 부품자리 제약조건 기판 설정; error
+    @(115.2060 mm, 95.0960 mm): Footprint J12
+    @(110.1260 mm, 92.5310 mm): Footprint H9
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: 기판 구성 제약 실크; warning
+    @(160.0000 mm, 50.0000 mm): Segment on Edge.Cuts
+    @(160.9100 mm, 146.6900 mm): Segment of J6 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: 기판 구성 제약 실크; warning
+    @(160.0000 mm, 50.0000 mm): Segment on Edge.Cuts
+    @(160.9100 mm, 166.5100 mm): Segment of J6 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: 기판 구성 제약 실크; warning
+    @(160.0000 mm, 50.0000 mm): Segment on Edge.Cuts
+    @(160.9100 mm, 57.9900 mm): Segment of J1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: 기판 구성 제약 실크; warning
+    @(160.0000 mm, 50.0000 mm): Segment on Edge.Cuts
+    @(160.9100 mm, 73.6100 mm): Segment of J1 on F.Silkscreen
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

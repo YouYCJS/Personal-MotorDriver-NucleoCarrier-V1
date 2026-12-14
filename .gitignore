@@ -1,0 +1,21 @@
+# KiCad 자동 기록 · 백업 · 화면 상태
+.history/
+*-backups/
+*.kicad_prl
+_autosave-*
+*.lck
+fp-info-cache
+*.log
+# 큰 3D 내보내기 (KiCad 에서 다시 만들 수 있음)
+carrier.step
+# 남의 자료(데이터시트 · 회로도 PDF) · 이전 판
+자료/
+JLC주문/이전판_쓰지않음/
+# 주문용 압축은 최종판만 넣음
+*.zip
+!JLC주문/*_final6.zip
+# 파이썬 · OS
+.venv/
+__pycache__/
+Thumbs.db
+desktop.ini
